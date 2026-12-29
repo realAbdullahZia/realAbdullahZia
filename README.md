@@ -1,16 +1,25 @@
-## Hi there 👋
+# Abdullah Zia
 
-<!--
-**realAbdullahZia/realAbdullahZia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building with AI, and automating content workflows around it.
 
-Here are some ideas to get you started:
+## Focus Areas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **AI Development** — building practical AI-powered tools and workflows
+- **AI Vibe Coding** — shipping software fast with AI-assisted development
+- **AI Model Training** — exploring how models are trained, tuned, and evaluated
+- **YouTube Automation** — systems for repeatable, scalable video workflows
+- **Facebook & TikTok Monetization** — content systems built around platform monetization
+
+## What I Work On
+
+- AI-assisted applications and automation pipelines
+- Content production systems for short-form and long-form video platforms
+- Experimenting with new AI models and developer tools as they land
+
+## Open Source
+
+I'm actively getting into open source contribution — fixing real bugs in projects I use, with reproduced issues, tested fixes, and clean, focused pull requests. Quality over quantity.
+
+---
+
+*Always learning, always building.*
